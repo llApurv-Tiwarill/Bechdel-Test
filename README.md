@@ -30,7 +30,6 @@ cd Bechdel-Test
 pip install -r requirements.txt
 jupyter notebook Bechdel_score_data_visualization.ipynb
 ```
-Run the cells from top to bottom (or **Kernel → Restart & Run All**). Keep the CSV files in the same folder as the notebook.
 
 ## Changes from the original notebook
 - The original first cell downloaded data from `bechdeltest.com/api/v1/getAllMovies`, which is no longer available. It now reads `raw_bechdel.csv`, a saved copy of the same data (up to 2021).
@@ -39,7 +38,6 @@ Run the cells from top to bottom (or **Kernel → Restart & Run All**). Keep the
 
 Because the data now runs to 2021, charts and numbers may differ slightly from the original article.
 
-## Credits
-Article, analysis and notebook by Natassha Selvaraj: [The Bechdel Test: Analyzing gender disparity in Hollywood](https://medium.com/data-science/the-bechdel-test-analyzing-gender-disparity-in-hollywood-263cd4bcd9d). Used here for learning, with her permission.
+
 
 Data: bechdeltest.com (CC BY-NC 3.0), via the TidyTuesday project; Kaggle; and the IMDb ratings dataset. Please check each source's terms before reusing the data.
