@@ -25,7 +25,7 @@ A film passes the Bechdel test if it has:
 
 ## How to run
 ```bash
-git clone https://github.com/<your-username>/Bechdel-Test.git
+git clone https://github.com/[llApurv-Tiwarill]/Bechdel-Test.git
 cd Bechdel-Test
 pip install -r requirements.txt
 jupyter notebook Bechdel_score_data_visualization.ipynb
